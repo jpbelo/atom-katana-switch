@@ -32,3 +32,12 @@ Pressing the Blue or Red buttons send the midi message that toggles the pedal st
 
 ## How it works:
 Use the microcontroller as a BLE host to connect to the Katana's bluetooth and send MIDI commands.
+
+Messages send over ch. 1
+
+## MIDI commands
+
+- Booster SW - CC#16
+- Mod SW - CC#17
+- FX SW - CC#18
+- solo SW - ignore for now leave empty send nothing
